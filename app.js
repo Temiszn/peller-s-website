@@ -1,6 +1,4 @@
-git add .
-git commit -m "Integrate Vercel Analytics for visitor tracking"
-git push origin main'use strict';
+'use strict';
 const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');
 const overlay=document.querySelector('#full-menu');
 function closeMenu(){if(overlay.open)overlay.close();}
