@@ -1,3 +1,6 @@
+import { inject } from '@vercel/analytics';
+
+inject();
 'use strict';
 const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');
 const overlay=document.querySelector('#full-menu');
